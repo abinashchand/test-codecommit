@@ -1,0 +1,20 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 18
+  pre_build:
+    commands:
+      - echo "Preparing build environment..."
+  build:
+    commands:
+      - echo "Building application..."
+      # Optional compilation or optimization commands go here
+  post_build:
+    commands:
+      - echo "Build completed on `date`"
+artifacts:
+  files:
+    - index.html
+    - appspec.yml
